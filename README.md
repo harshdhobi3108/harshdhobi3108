@@ -1,155 +1,128 @@
-# Hi, I'm Harsh Dhobi 👋
+# Harsh Dhobi
 
-### Computer Engineer | Full-Stack Developer | AI & Data Analytics Enthusiast
+**Computer Engineer | Full-Stack Developer | Data Analytics**
 
-I am a Computer Engineering graduate from **CHARUSAT University, Gujarat, India**, passionate about building practical software solutions that combine modern web technologies, data analytics, and intelligent systems.
+I build software applications and data-driven solutions with a focus on usability, maintainability, and solving practical problems.
 
-I enjoy turning ideas into functional products — from full-stack web applications and business management platforms to predictive analytics systems that transform real-world data into actionable insights.
+My work spans full-stack web development, database-driven applications, business process automation, and data analytics. I enjoy taking projects from an initial idea through implementation, testing, and deployment.
 
-Currently, I focus on developing scalable applications, improving software architecture, and building data-driven solutions.
-
-🌐 **Portfolio:** [harshdhobi.vercel.app](https://harshdhobi.vercel.app)
+**Portfolio:** [harshdhobi.vercel.app](https://harshdhobi.vercel.app)
 
 ---
 
-## 🚀 Featured Projects
+## About
 
-### 1. Enterprise Predictive Analytics & Decision Support System
+- Computer Engineering background from CHARUSAT University, Gujarat.
+- Experience developing full-stack web applications and data analytics platforms.
+- Interested in software engineering, backend development, databases, and applied machine learning.
+- Comfortable working across application development, data processing, and deployment.
+- Focused on writing maintainable code and building practical, user-oriented products.
 
-A data-driven analytics platform designed to transform business data into meaningful insights and support better decision-making.
+## Selected Projects
 
-- Customer segmentation using RFM analysis.
-- Identification of VIP, loyal, at-risk, and lost customers.
-- Customer revenue and purchasing behavior analysis.
-- Retention analytics and predictive insights.
-- Interactive dashboards and downloadable reports.
+### Enterprise Predictive Analytics & Decision Support System
 
-**Technologies:** Python, Streamlit, Pandas, NumPy, Scikit-learn, Machine Learning.
+**Python · Streamlit · Pandas · NumPy · Scikit-learn**
 
-🔗 [Live Application](https://insightcore.streamlit.app/) · [Source Code](https://github.com/harshdhobi3108/Enterprise-Scale-Predictive-Analytics-and-Decision-Support-System)
+An interactive analytics platform that converts business data into actionable customer and revenue insights.
 
-### 2. HotelLux – Hotel Booking & Management System
+- Developed RFM-based customer segmentation.
+- Identified VIP, loyal, at-risk, and inactive customer groups.
+- Built customer revenue and purchasing behaviour analysis.
+- Implemented retention-focused analytics and interactive dashboards.
+- Presented business insights through a Streamlit application.
 
-A full-stack hotel booking and management application designed to streamline hotel operations and customer reservations.
+[Live Application](https://insightcore.streamlit.app/) · [GitHub Repository](https://github.com/harshdhobi3108/Enterprise-Scale-Predictive-Analytics-and-Decision-Support-System)
 
-- Room browsing and booking management.
-- Customer authentication and account management.
-- Online payment integration using Razorpay.
-- Invoice generation and email notifications.
-- Admin dashboard with role-based access control.
-- Maintenance, expenses, and guest service management.
+### HotelLux — Hotel Booking & Management System
 
-**Technologies:** PHP, MySQL, JavaScript, HTML, CSS, Razorpay, Composer.
+**PHP · MySQL · JavaScript · HTML · CSS · Razorpay**
 
-🔗 [Source Code](https://github.com/harshdhobi3108/hotel-booking-project)
+A hotel booking and administration platform designed to manage reservations and operational workflows.
 
-### 3. CallBridge – Communication Platform
+- Implemented room browsing and reservation workflows.
+- Integrated customer authentication and online payments.
+- Developed invoice generation and email notification functionality.
+- Built role-based administration for different staff responsibilities.
+- Added operational modules for expenses, maintenance, and guest services.
 
-A web-based communication project focused on delivering a modern, user-friendly experience through a full-stack application architecture.
+[GitHub Repository](https://github.com/harshdhobi3108/hotel-booking-project)
 
-**Technologies:** Next.js, React, TypeScript, and modern web technologies.
+### CallBridge — Web Application
 
-🔗 [Live Application](https://call-bridge-project.vercel.app/) · [Source Code](https://github.com/harshdhobi3108/CallBridgeProject)
+**Next.js · React · TypeScript**
 
-### 4. EcoSage – Sustainable E-commerce Platform
+A web application built with a modern frontend stack, focusing on a structured application experience and responsive interface.
 
-A sustainability-focused e-commerce platform that promotes eco-friendly products through a modern shopping experience.
+[Live Application](https://call-bridge-project.vercel.app/) · [GitHub Repository](https://github.com/harshdhobi3108/CallBridgeProject)
 
-- Dynamic product listings.
-- Product categorization and filtering.
-- Sustainability-focused product information.
-- Responsive user interface.
+### EcoSage — Sustainable E-commerce Platform
 
-**Technologies:** Next.js, React, MongoDB, JavaScript.
+**Next.js · React · MongoDB · JavaScript**
 
-🔗 [Live Application](https://eco-sage.vercel.app/) · [Source Code](https://github.com/harshdhobi3108/EcoSageProject)
+An e-commerce application centred on eco-friendly products and a modern online shopping experience.
 
-### 5. Personal Developer Portfolio
+- Developed product browsing and categorisation.
+- Integrated MongoDB for application data.
+- Built a responsive interface using modern web technologies.
 
-A professional portfolio showcasing my technical skills, projects, development experience, and selected case studies.
+[Live Application](https://eco-sage.vercel.app/) · [GitHub Repository](https://github.com/harshdhobi3108/EcoSageProject)
 
-- Dedicated project case studies.
-- Modern responsive interface.
-- Project demonstrations and technical details.
-- Professional contact section.
+### Developer Portfolio
 
-**Technologies:** Next.js, React, TypeScript, Tailwind CSS.
+**Next.js · React · TypeScript · Tailwind CSS**
 
-🔗 [Visit Portfolio](https://harshdhobi.vercel.app/) · [Source Code](https://github.com/harshdhobi3108/harsh-dhobi-portfolio)
+My personal portfolio, featuring selected projects, technical case studies, and professional information.
 
----
-
-## 💻 Technical Skills
-
-### Programming Languages
-
-
-
-
-\
-
-
-### Frontend Development
-
-
-
-
-\
-
-
-### Backend & Database
-
-
-
-\
-
-
-### Data Analytics & Machine Learning
-
-
-
-\
-
-
-### Tools & Platforms
-
-
-
-
-\
-
+[Visit Portfolio](https://harshdhobi.vercel.app/) · [GitHub Repository](https://github.com/harshdhobi3108/harsh-dhobi-portfolio)
 
 ---
 
-## 🎓 Education
+## Technical Skills
 
-**B.Tech in Computer Engineering**
-Charotar University of Science and Technology (CHARUSAT)
+| Domain | Technologies |
+|---|---|
+| Programming | Python, JavaScript, TypeScript, PHP, C++ |
+| Frontend | React, Next.js, HTML5, CSS3, Tailwind CSS |
+| Backend | Node.js, Express.js, PHP |
+| Databases | MySQL, MongoDB |
+| Data & Machine Learning | Pandas, NumPy, Scikit-learn, Streamlit |
+| Tools & Platforms | Git, GitHub, Postman, Vercel, VS Code |
+
+---
+
+## Education
+
+**Bachelor of Technology — Computer Engineering**
+
+Charotar University of Science and Technology (CHARUSAT)  
 Gujarat, India
 
 ---
 
-## 📊 GitHub Statistics
+## GitHub Overview
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=harshdhobi3108&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=harshdhobi3108\&show_icons=true\&theme=github_dark\&hide_border=true)" height="165" alt="GitHub Statistics" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=harshdhobi3108&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=harshdhobi3108\&layout=compact\&theme=github_dark\&hide_border=true)" height="165" alt="Most Used Languages" />
-\</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=harshdhobi3108&show_icons=true&hide_border=true&theme=transparent" height="160" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshdhobi3108&layout=compact&hide_border=true&theme=transparent" height="160" alt="Most used languages" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=harshdhobi3108&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=harshdhobi3108\&theme=github-dark-blue\&hide_border=true)" width="75%" alt="GitHub Contribution Streak" />
-\</p>
-
----
-
-## 🤝 Let's Connect
-
-I'm interested in connecting with developers, engineers, and technology enthusiasts, and exploring opportunities to collaborate on meaningful software projects.
-
-\<p align="left">   \<a href="[https://harshdhobi.vercel.app/](https://harshdhobi.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/harshdhobi/](https://www.linkedin.com/in/harshdhobi/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:harshdhobi31\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=harshdhobi3108&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>Building practical solutions. Learning continuously. Creating with purpose.\</i>
-\</p>
+## Contact
+
+I'm open to connecting with software developers, engineering professionals, and teams working on meaningful technology projects.
+
+- **Portfolio:** [harshdhobi.vercel.app](https://harshdhobi.vercel.app)
+- **LinkedIn:** [linkedin.com/in/harsh-dhobi-a09222321](https://www.linkedin.com/in/harsh-dhobi-a09222321)
+- **Email:** [harshdhobi31@gmail.com](mailto:harshdhobi31@gmail.com)
+
+---
+
+<p align="center">
+  <sub>Designing and building software that solves real-world problems.</sub>
+</p>
