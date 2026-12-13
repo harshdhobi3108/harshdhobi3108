@@ -1,18 +1,155 @@
-# 💫 About Me:
- I am currently working on :<br>EcoSage – A sustainable e-commerce platform that highlights eco-friendly products. It features dynamic product listings, category filtering, badges for sustainability, and a smooth UI powered by React.js. The focus is on promoting green living while delivering a seamless shopping experience.<br><br> I am looking to collaborate on<br>I'm open to collaborating on web development projects (React.js, Node.js, MongoDB) and AI/ML applications, especially those involving real-world datasets, image processing, or user-focused product design.<br><br> I am currently learning<br>I'm a B.Tech 4th Year Computer Engineering student with a strong passion for web development and AI/ML. I love building practical, real-world projects that solve meaningful problems, from sustainable shopping platforms to cloud-based tools and movie booking systems.<br><br>Ask me about<br>Building scalable frontend applications with React.js<br>Structuring a full-stack project using the MERN stack<br>Participating in hackathons (like DoseHack, IndoML, Amazon ML Challenge)<br>Creating image-related tools with cloud integration<br><br><br><br>
+# Hi, I'm Harsh Dhobi 👋
 
+### Computer Engineer | Full-Stack Developer | AI & Data Analytics Enthusiast
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/harshdhobi_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](http://www.linkedin.com/in/harsh-dhobi-a09222321) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:harshdhobi31@gmail.com) 
+I am a Computer Engineering graduate from **CHARUSAT University, Gujarat, India**, passionate about building practical software solutions that combine modern web technologies, data analytics, and intelligent systems.
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=harshdhobi3108&theme=dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=harshdhobi3108&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=harshdhobi3108&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+I enjoy turning ideas into functional products — from full-stack web applications and business management platforms to predictive analytics systems that transform real-world data into actionable insights.
+
+Currently, I focus on developing scalable applications, improving software architecture, and building data-driven solutions.
+
+🌐 **Portfolio:** [harshdhobi.vercel.app](https://harshdhobi.vercel.app)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=harshdhobi3108&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🚀 Featured Projects
+
+### 1. Enterprise Predictive Analytics & Decision Support System
+
+A data-driven analytics platform designed to transform business data into meaningful insights and support better decision-making.
+
+- Customer segmentation using RFM analysis.
+- Identification of VIP, loyal, at-risk, and lost customers.
+- Customer revenue and purchasing behavior analysis.
+- Retention analytics and predictive insights.
+- Interactive dashboards and downloadable reports.
+
+**Technologies:** Python, Streamlit, Pandas, NumPy, Scikit-learn, Machine Learning.
+
+🔗 [Live Application](https://insightcore.streamlit.app/) · [Source Code](https://github.com/harshdhobi3108/Enterprise-Scale-Predictive-Analytics-and-Decision-Support-System)
+
+### 2. HotelLux – Hotel Booking & Management System
+
+A full-stack hotel booking and management application designed to streamline hotel operations and customer reservations.
+
+- Room browsing and booking management.
+- Customer authentication and account management.
+- Online payment integration using Razorpay.
+- Invoice generation and email notifications.
+- Admin dashboard with role-based access control.
+- Maintenance, expenses, and guest service management.
+
+**Technologies:** PHP, MySQL, JavaScript, HTML, CSS, Razorpay, Composer.
+
+🔗 [Source Code](https://github.com/harshdhobi3108/hotel-booking-project)
+
+### 3. CallBridge – Communication Platform
+
+A web-based communication project focused on delivering a modern, user-friendly experience through a full-stack application architecture.
+
+**Technologies:** Next.js, React, TypeScript, and modern web technologies.
+
+🔗 [Live Application](https://call-bridge-project.vercel.app/) · [Source Code](https://github.com/harshdhobi3108/CallBridgeProject)
+
+### 4. EcoSage – Sustainable E-commerce Platform
+
+A sustainability-focused e-commerce platform that promotes eco-friendly products through a modern shopping experience.
+
+- Dynamic product listings.
+- Product categorization and filtering.
+- Sustainability-focused product information.
+- Responsive user interface.
+
+**Technologies:** Next.js, React, MongoDB, JavaScript.
+
+🔗 [Live Application](https://eco-sage.vercel.app/) · [Source Code](https://github.com/harshdhobi3108/EcoSageProject)
+
+### 5. Personal Developer Portfolio
+
+A professional portfolio showcasing my technical skills, projects, development experience, and selected case studies.
+
+- Dedicated project case studies.
+- Modern responsive interface.
+- Project demonstrations and technical details.
+- Professional contact section.
+
+**Technologies:** Next.js, React, TypeScript, Tailwind CSS.
+
+🔗 [Visit Portfolio](https://harshdhobi.vercel.app/) · [Source Code](https://github.com/harshdhobi3108/harsh-dhobi-portfolio)
+
+---
+
+## 💻 Technical Skills
+
+### Programming Languages
+
+
+
+
+\
+
+
+### Frontend Development
+
+
+
+
+\
+
+
+### Backend & Database
+
+
+
+\
+
+
+### Data Analytics & Machine Learning
+
+
+
+\
+
+
+### Tools & Platforms
+
+
+
+
+\
+
+
+---
+
+## 🎓 Education
+
+**B.Tech in Computer Engineering**
+Charotar University of Science and Technology (CHARUSAT)
+Gujarat, India
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=harshdhobi3108&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=harshdhobi3108\&show_icons=true\&theme=github_dark\&hide_border=true)" height="165" alt="GitHub Statistics" />
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=harshdhobi3108&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=harshdhobi3108\&layout=compact\&theme=github_dark\&hide_border=true)" height="165" alt="Most Used Languages" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=harshdhobi3108&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=harshdhobi3108\&theme=github-dark-blue\&hide_border=true)" width="75%" alt="GitHub Contribution Streak" />
+\</p>
+
+---
+
+## 🤝 Let's Connect
+
+I'm interested in connecting with developers, engineers, and technology enthusiasts, and exploring opportunities to collaborate on meaningful software projects.
+
+\<p align="left">   \<a href="[https://harshdhobi.vercel.app/](https://harshdhobi.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/harshdhobi/](https://www.linkedin.com/in/harshdhobi/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:harshdhobi31\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>Building practical solutions. Learning continuously. Creating with purpose.\</i>
+\</p>
