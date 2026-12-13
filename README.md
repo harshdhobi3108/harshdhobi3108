@@ -80,14 +80,14 @@ My personal portfolio, featuring selected projects, technical case studies, and 
 
 ## Technical Skills
 
-| Domain | Technologies |
-|---|---|
-| Programming | Python, JavaScript, TypeScript, PHP, C++ |
-| Frontend | React, Next.js, HTML5, CSS3, Tailwind CSS |
-| Backend | Node.js, Express.js, PHP |
-| Databases | MySQL, MongoDB |
-| Data & Machine Learning | Pandas, NumPy, Scikit-learn, Streamlit |
-| Tools & Platforms | Git, GitHub, Postman, Vercel, VS Code |
+| Domain                  | Technologies                              |
+| ----------------------- | ----------------------------------------- |
+| Programming             | Python, JavaScript, TypeScript, PHP, C++  |
+| Frontend                | React, Next.js, HTML5, CSS3, Tailwind CSS |
+| Backend                 | Node.js, Express.js, PHP                  |
+| Databases               | MySQL, MongoDB                            |
+| Data & Machine Learning | Pandas, NumPy, Scikit-learn, Streamlit    |
+| Tools & Platforms       | Git, GitHub, Postman, Vercel, VS Code     |
 
 ---
 
@@ -95,21 +95,16 @@ My personal portfolio, featuring selected projects, technical case studies, and 
 
 **Bachelor of Technology — Computer Engineering**
 
-Charotar University of Science and Technology (CHARUSAT)  
+Charotar University of Science and Technology (CHARUSAT)
 Gujarat, India
 
 ---
 
 ## GitHub Overview
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=harshdhobi3108&show_icons=true&hide_border=true&theme=transparent" height="160" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshdhobi3108&layout=compact&hide_border=true&theme=transparent" height="160" alt="Most used languages" />
-</p>
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=harshdhobi3108&show_icons=true&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api?username=harshdhobi3108\&show_icons=true\&hide_border=true\&theme=transparent)" height="160" alt="GitHub statistics" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=harshdhobi3108&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=harshdhobi3108\&layout=compact\&hide_border=true\&theme=transparent)" height="160" alt="Most used languages" /> \</p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=harshdhobi3108&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
-</p>
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=harshdhobi3108&hide_border=true&theme=transparent](https://streak-stats.demolab.com?user=harshdhobi3108\&hide_border=true\&theme=transparent)" alt="GitHub contribution streak" /> \</p>
 
 ---
 
@@ -118,11 +113,11 @@ Gujarat, India
 I'm open to connecting with software developers, engineering professionals, and teams working on meaningful technology projects.
 
 - **Portfolio:** [harshdhobi.vercel.app](https://harshdhobi.vercel.app)
-- **LinkedIn:** [linkedin.com/in/harshdhobi](www.linkedin.com/in/harshdhobi)
-- **Email:** [harshdhobi31@gmail.com](mailto:harshdhobi31@gmail.com)
+- **LinkedIn:** [linkedin.com/in/harsh-dhobi-a09222321](https://www.linkedin.com/in/harsh-dhobi-a09222321)
+- **Email:** [harshdhobi31@gmail.com](mailto\:harshdhobi31@gmail.com)
 
 ---
 
-<p align="center">
-  <sub>Designing and building software that solves real-world problems.</sub>
-</p>
+\<p align="center">
+&#x20; \<sub>Designing and building software that solves real-world problems.\</sub>
+\</p>
