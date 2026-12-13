@@ -118,7 +118,7 @@ Gujarat, India
 I'm open to connecting with software developers, engineering professionals, and teams working on meaningful technology projects.
 
 - **Portfolio:** [harshdhobi.vercel.app](https://harshdhobi.vercel.app)
-- **LinkedIn:** [linkedin.com/in/harsh-dhobi-a09222321](https://www.linkedin.com/in/harsh-dhobi-a09222321)
+- **LinkedIn:** [linkedin.com/in/harsh-dhobi-a09222321](www.linkedin.com/in/harshdhobi)
 - **Email:** [harshdhobi31@gmail.com](mailto:harshdhobi31@gmail.com)
 
 ---
