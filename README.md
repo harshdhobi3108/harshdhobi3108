@@ -117,7 +117,3 @@ I'm open to connecting with software developers, engineering professionals, and 
 - **Email:** [harshdhobi31@gmail.com](mailto\:harshdhobi31@gmail.com)
 
 ---
-
-\<p align="center">
-&#x20; \<sub>Designing and building software that solves real-world problems.\</sub>
-\</p>
